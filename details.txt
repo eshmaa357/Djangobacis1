@@ -1,0 +1,5 @@
+for Django basic
+Username (leave blank to use 'ishmatimsina'): admin
+Email address: admin123@gmail.com
+Password: admin
+Password (again):admin 
